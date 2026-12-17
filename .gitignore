@@ -30,5 +30,3 @@ migrate_working_dir/
 build/
 /lib/src/widgets
 /lib/src/layouts
-config.bat
-node_modules
